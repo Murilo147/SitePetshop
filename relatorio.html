@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="menu.js" defer></script>
+</head>
+<body>
+    <header id="menu-principal"></header>
+    
+    <div id="secao-botoes" class="formulario-secao ativo">
+        <div>
+            <h1>Relatórios</h1>
+            <p>Aqui você pode gerar relatórios detalhados sobre os atendimentos realizados, incluindo informações sobre clientes, animais e serviços prestados.</p>
+        </div>
+        <br>
+        <div>
+            <button onclick="gerarRelatorio('relatorio-clientes')">Gerar Relatório de clientes</button>
+        </div>
+        <br>
+        <div>
+            <button onclick="gerarRelatorio('relatorio-funcionarios')">Gerar Relatório de Funcionários</button>
+        </div>
+        <br>
+        <div>
+            <button onclick="gerarRelatorio('relatorio-animais')">Gerar Relatório de Animais</button>
+        </div>
+        <br>
+        <div>
+            <button onclick="gerarRelatorio('relatorio-atendimentos')">Gerar Relatório de Atendimentos</button>
+        </div>
+    </div>
+
+    <!-- RELATÓRIO DE CLIENTES -->
+    <div id="relatorio-clientes" class="formulario-secao">
+        <h1>Relatório de Clientes</h1>
+        <hr>
+        <table class="tabela-relatorio">
+            <tr>
+                <th>Nome</th>
+                <th>CPF</th>
+                <th>Telefone</th>
+                <th>Email</th>
+            </tr>
+        </table>
+        <br>
+        <button type="button" onclick="voltarParaBotoes()">Voltar aos Relatórios</button>
+    </div>
+
+    <!-- RELATÓRIO DE FUNCIONÁRIOS -->
+    <div id="relatorio-funcionarios" class="formulario-secao">
+        <h1>Relatório de Funcionários</h1>
+        <hr>
+        <table class="tabela-relatorio">
+            <tr>
+                <th>Nome</th>
+                <th>Número de matrícula</th>
+                <th>Qualificação</th>
+                <th>Descrição da Função</th>
+                <th>Carga horária semanal</th>
+            </tr>
+        </table>
+        <br>
+        <button type="button" onclick="voltarParaBotoes()">Voltar aos Relatórios</button>
+    </div>
+
+    <!-- RELATÓRIO DE ANIMAIS -->
+    <div id="relatorio-animais" class="formulario-secao">
+        <h1>Relatório de Animais</h1>
+        <hr>
+        <table class="tabela-relatorio">
+            <tr>
+                <th>Nome</th>
+                <th>Peso</th>
+                <th>Altura</th>
+                <th>Espécie</th>
+                <th>Sexo</th>
+            </tr>
+        </table>
+        <br>
+        <button type="button" onclick="voltarParaBotoes()">Voltar aos Relatórios</button>
+    </div>
+
+    <!-- RELATÓRIO DE ATENDIMENTOS -->
+    <div id="relatorio-atendimentos" class="formulario-secao">
+        <h1>Relatório de Atendimentos</h1>
+        <hr>
+        <table class="tabela-relatorio">
+            <tr>
+                <th>Código</th>
+                <th>Data</th>
+                <th>Cliente</th>
+                <th>Animal</th>
+                <th>Funcionário</th>
+            </tr>
+        </table>
+        <br>
+        <button type="button" onclick="voltarParaBotoes()">Voltar aos Relatórios</button>
+    </div>
+
+    <footer>
+        <p>Trabalho de Programação de Sistemas Web 2026</p>
+    </footer>
+</body>
+</html>

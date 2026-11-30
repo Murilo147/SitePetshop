@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="dp-menu">
+            <ul>
+                <li>
+                    <a href="index.html">
+                        <div class="logo">
+                            <img src="images/obraDoCãoLogo.png" alt="Logo">
+                            <span>Obra do Cão - PetShop</span>
+                        </div> 
+                    </a>
+                </li>
+
+                <li><a href="cliente.html" class="item">Clientes</a>
+                    <ul>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('cad-cliente')">Cadastrar Cliente</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('cons-cliente')">Consultar Cliente</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('alt-cliente')">Alterar Cliente</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('rem-cliente')">Remover Cliente</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="funcionario.html" class="item">Funcionários</a>
+                    <ul>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('cad-funcionario')">Cadastro de Funcionário</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('cons-funcionario')">Consulta de Funcionário</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('alt-funcionario')">Alteração de Funcionário</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('rem-funcionario')">Remoção de Funcionário</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="animal.html" class="item">Animais</a>
+                    <ul>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('cad-animal')">Cadastro de Animal</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('cons-animal')">Consulta de Animal</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('alt-animal')">Alteração de Animal</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('rem-animal')">Remoção de Animal</a></li>
+                    </ul>                    
+                </li>
+
+                <li><a href="atendimento.html" class="item">Atendimentos</a>
+                    <ul>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('cad-atendimento')">Cadastro de Atendimento</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('cons-atendimento')">Consulta de Atendimento</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('alt-atendimento')">Alteração de Atendimento</a></li>
+                        <li><a href="javascript:void(0)" onclick="mostrarFormulario('rem-atendimento')">Remoção de Atendimento</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="relatorio.html" class="item">Relatórios</a>
+                    <ul>
+                        <li><a href="#">Clientes cadastrados</a></li>
+                        <li><a href="#">Funcionários cadastrados</a></li>
+                        <li><a href="#">Animais cadastrados</a></li>
+                        <li><a href="#">Atendimentos realizados</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </nav>
+        <div id="apresentaçao-trabalho">
+            <h4><strong>Obra do Cão - PetShop</strong></h4>
+            <p>Projeto acadêmico desenvolvido por <strong>Murilo</strong> e <strong>Gianlucca</strong> para a disciplina de <strong>Programação de Sistemas Web</strong>.</p>
+        </div>
+    </header>
+</body>
+</html>

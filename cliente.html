@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cliente</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="menu-principal"></header>
+
+        <div id="cad-cliente" class="formulario-secao ativo">
+            <h2>Cadastrar Cliente</h2>
+            <hr>
+
+            <form action="armazena.php" method="POST">
+                <div class="campo-formulario">
+                    <label for="cliente-nome">Nome</label>
+                    <input type="text" id="cliente-nome" placeholder="Digite o nome" name="nome_cadastro" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="cliente-telefone">Telefone</label>
+                    <input type="tel" id="cliente-telefone" placeholder="(DD) NNNN-NNNN"
+                        oninput="mascaraTelefone(this)" minlength="14" maxlength="15" name="telefone_cadastro" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="cliente-email">Email</label>
+                    <input type="email" id="cliente-email" placeholder="exemplo@email.com" name="email_cadastro" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="cliente-rg">RG</label>
+                    <input type="text" id="cliente-rg" placeholder="NN.NNN.NNN-N"
+                        oninput="mascaraRG(this)" maxlength="12" name="rg_cadastro" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="cliente-cpf">CPF</label>
+                    <input type="text" id="cliente-cpf" placeholder="NNN.NNN.NNN-NN"
+                        oninput="mascaraCPF(this)" maxlength="14" name="cpf_cadastro" required>
+                </div>
+
+                <input type="hidden" name="acao" value="cadastrar_cliente">
+
+                <div class="acoes-formulario">
+                    <button type="submit" class="btn-primario">Cadastrar</button>
+                </div>
+            </form>
+        </div>
+
+
+        <div id="cons-cliente" class="formulario-secao">
+            <h2>Consultar Cliente</h2>
+            <hr>
+
+            <form action="armazena.php" method="POST">
+
+                <div class="campo-formulario">
+                    <label for="consulta-cpf">CPF</label>
+                    <input type="text" id="consulta-cpf" placeholder="Digite o CPF para consulta"
+                        oninput="mascaraCPF(this)" maxlength="14" name="cpf_consulta" required>
+                </div>
+
+                <input type="hidden" name="acao" value="consultar_cliente">
+
+                <div class="acoes-formulario">
+                    <button type="submit" class="btn-primario">Consultar</button>
+                </div>
+            </form>
+        </div>
+
+
+        <div id="alt-cliente" class="formulario-secao">
+            <h2>Alterar Cliente</h2>
+            <hr>
+
+            <form action="armazena.php" method="POST">
+                <div class="campo-formulario">
+                    <label for="alterar-cpf">CPF</label>
+                    <input type="text" id="alterar-cpf" placeholder="Digite o CPF para pesquisar"
+                        oninput="mascaraCPF(this)" maxlength="14" name="cpf_pesquisa_alteracao" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="alterar-telefone">Telefone</label>
+                    <input type="text" id="alterar-telefone" placeholder="Digite o telefone para alterar"
+                        oninput="mascaraTelefone(this)" minlength="14" maxlength="15" name="telefone_alteracao">
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="alterar-email">Email</label>
+                    <input type="email" id="alterar-email" placeholder="Digite o E-mail para alterar" name="email_alteracao">
+                </div>
+
+                <input type="hidden" name="acao" value="alterar_cliente">
+
+                <div class="acoes-formulario">
+                    <button type="submit" class="btn-primario">Alterar</button>
+                </div>
+            </form>
+        </div>
+
+
+        <div id="rem-cliente" class="formulario-secao">
+            <h2>Remover Cliente</h2>
+            <hr>
+
+            <form action="armazena.php" method="POST">
+                <div class="campo-formulario">
+                    <label for="remover-cpf">CPF</label>
+                    <input type="text" id="remover-cpf" placeholder="Digite o CPF para remover"
+                        oninput="mascaraCPF(this)" maxlength="14" name="cpf_pesquisa_remocao" required>
+                </div>
+
+                <input type="hidden" name="acao" value="remover_cliente">
+
+                <div class="acoes-formulario">
+                    <button type="submit" class="btn-perigo">Remover</button>
+                </div>
+            </form>
+        </div>
+
+    <footer>
+        <p>Trabalho de Programação de Sistemas Web 2026</p>
+    </footer>
+</body>
+</html>

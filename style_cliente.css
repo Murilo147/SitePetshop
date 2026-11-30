@@ -1,0 +1,98 @@
+/* Reseta margens e preenchimentos padrão do navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* --- CABEÇALHO ---*/
+header{
+    background-color: wheat ;
+}
+/*MENU*/
+.dp-menu ul{
+    list-style-type: none;
+    padding: 0;
+    background-color: wheat;
+}
+
+.dp-menu ul li{
+    display: inline;
+    position: relative;
+}
+
+.dp-menu ul li a{
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px;
+    transition: background .3s;
+   
+}
+
+.dp-menu ul li .item:hover{
+    background-color: burlywood;
+}
+
+/*SUB MENU*/
+
+.dp-menu ul ul{
+    display: none;
+    left: 0;
+    position: absolute;
+}
+
+.dp-menu ul li:hover ul{
+    display: block;
+}
+
+.dp-menu ul ul{
+    width: 200px;
+}
+
+.dp-menu ul ul li a{
+    display: block;
+}
+.dp-menu ul ul li a:hover{
+    background-color: whitesmoke;
+}
+
+/*LOGO*/
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 20px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo span {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/*FIM DA ESTILIZAÇÃO DO MENU PRINCIPAL*/
+/*FIM DO CABEÇALHO*/
+body{
+    background-color: #e6aa77;
+}
+.header-painel {
+    color: rgb(71, 18, 18);
+    text-align: center;
+}
+
+.categoria-titulo {
+    color: brown;
+}
+
+.formulario-secao {
+    display: none;
+}
+
+.formulario-secao.ativo {
+    display: block;
+}

@@ -1,0 +1,255 @@
+/* Reseta margens e preenchimentos padrão do navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* --- CABEÇALHO ---*/
+header{
+    background-color: wheat;
+}
+/*MENU*/
+.dp-menu ul{
+    list-style-type: none;
+    padding: 0;
+    background-color: wheat;
+}
+
+.dp-menu ul li{
+    display: inline;
+    position: relative;
+}
+
+.dp-menu ul li a{
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px;
+    transition: background .3s;
+   
+}
+
+.dp-menu ul li .item:hover{
+    background-color: burlywood;
+}
+
+/*SUB MENU*/
+
+.dp-menu ul ul{
+    display: none;
+    left: 0;
+    position: absolute;
+}
+
+.dp-menu ul li:hover ul{
+    display: block;
+}
+
+.dp-menu ul ul{
+    width: 200px;
+}
+
+.dp-menu ul ul li a{
+    display: block;
+}
+.dp-menu ul ul li a:hover{
+    background-color: whitesmoke;
+}
+
+/*LOGO*/
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 20px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo span {
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+}
+
+#apresentaçao-trabalho{
+    padding: 15px; 
+    border-radius: 5px; 
+    margin: 15px 0;
+    background-color: #f0ccb0;
+    margin-bottom: 0;
+}
+/*FIM DA ESTILIZAÇÃO DO MENU PRINCIPAL*/
+/*FIM DO CABEÇALHO*/
+body {
+    background-color: #e6aa77;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/*Estilização dos blocos de conteúdo do menu principal*/
+.container-principal{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    gap: 30px;
+    background-color: coral;
+    margin: 30px;
+    border: 4px solid black;
+    border-radius: 5px;
+}
+
+.texto-principal {
+    flex: 1;
+    border: 3px solid black;
+    border-radius: 20px;
+    padding: 15px;
+    background-color: chocolate;
+}
+
+.img-principal {
+    flex: 1;
+}
+
+.img-principal img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+
+.img-divulgativa{
+    border: 5px solid black;
+    border-radius: 10px;
+
+}
+hr{
+    border: none;               
+    border-top: 3px solid black; 
+    margin: 30px 0;            
+}
+
+span{
+    font-size: large;
+    color: white;
+}
+
+/*Rodapé*/
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
+
+/* Estrutura dos formulários */
+.formulario-secao {
+    width: 75%;
+    padding: 25px;
+    display: none;
+}
+
+.formulario-secao.ativo {
+    display: block;
+}
+
+/* Títulos */
+.formulario-secao h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.formulario-secao hr {
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin-bottom: 25px;
+}
+
+/* Organização dos campos */
+.campo-formulario {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.campo-formulario label {
+    width: 20%;
+    font-weight: bold;
+}
+
+.campo-formulario input {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Destaque ao selecionar um campo */
+.campo-formulario input:focus {
+    outline: none;
+    border-color: #66afe9;
+    box-shadow: 0 0 5px rgba(102, 175, 233, 0.5);
+}
+
+/* Botões */
+.acoes-formulario {
+    margin-left: 20%;
+    margin-top: 25px;
+}
+
+textarea {
+  width: 80%;
+  height: 60px;
+  resize: vertical;
+}
+
+.btn-primario,
+.btn-perigo {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-primario {
+    background-color: #337ab7;
+}
+
+.btn-primario:hover {
+    background-color: #286090;
+}
+
+.btn-perigo {
+    background-color: #d9534f;
+}
+
+.btn-perigo:hover {
+    background-color: #c9302c;
+}
+
+
+/*Estilização do fórmulário*/
+.tabela-relatorio {
+    width: 50%;
+    border-collapse: collapse;
+    
+}
+
+.tabela-relatorio th, .tabela-relatorio td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+    background-color: white;
+}

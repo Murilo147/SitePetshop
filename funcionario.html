@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funcionário</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="menu-principal"></header>
+
+    <!-- CADASTRAR FUNCIONÁRIO -->
+    <div id="cad-funcionario" class="formulario-secao ativo">
+        <h2>Cadastrar Funcionário</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="funcionario-nome">Nome</label>
+                <input type="text" id="funcionario-nome" placeholder="Digite o nome" name="nome_cadastro" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="funcionario-matricula">Número de matrícula</label>
+                <input type="text" id="funcionario-matricula" placeholder="Digite o número de matrícula" name="matricula_cadastro" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="funcionario-qualificacao">Qualificação</label>
+                <input type="text" id="funcionario-qualificacao" placeholder="Digite a qualificação" name="qualificacao_cadastro" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="funcionario-funcao">Descrição da função</label>
+                <textarea id="funcionario-funcao" placeholder="Descreva a função do funcionário" name="descricao_funcao_cadastro" required></textarea>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="funcionario-carga-horaria">Carga horária semanal</label>
+                <input type="number" id="funcionario-carga-horaria" placeholder="Digite a carga horária semanal" min="1" name="carga_horaria_cadastro" required>
+            </div>
+
+            <input type="hidden" name="acao" value="cadastrar_funcionario">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-primario">Cadastrar</button>
+            </div>
+        </form>
+    </div>
+
+
+    <!-- CONSULTAR FUNCIONÁRIO -->
+    <div id="cons-funcionario" class="formulario-secao">
+        <h2>Consultar Funcionário</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="consulta-matricula">Número de matrícula</label>
+                <input type="text" id="consulta-matricula" placeholder="Digite a matrícula para consulta" name="matricula_consulta" required>
+            </div>
+
+            <input type="hidden" name="acao" value="consultar_funcionario">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-primario">Consultar</button>
+            </div>
+        </form>
+    </div>
+
+
+    <!-- ALTERAR FUNCIONÁRIO -->
+    <div id="alt-funcionario" class="formulario-secao">
+        <h2>Alterar Funcionário</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="alterar-matricula">Número de matrícula</label>
+                <input type="text" id="alterar-matricula" placeholder="Digite a matrícula para pesquisar" name="matricula_pesquisa_alteracao" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="alterar-qualificacao">Qualificação</label>
+                <input type="text" id="alterar-qualificacao" placeholder="Digite a nova qualificação" name="qualificacao_alteracao">
+            </div>
+
+            <div class="campo-formulario">
+                <label for="alterar-funcao">Descrição da função</label>
+                <textarea id="alterar-funcao" placeholder="Digite a nova descrição da função" name="descricao_funcao_alteracao"></textarea>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="alterar-carga-horaria">Carga horária semanal</label>
+                <input type="number" id="alterar-carga-horaria" placeholder="Digite a nova carga horária" min="1" name="carga_horaria_alteracao">
+            </div>
+
+            <input type="hidden" name="acao" value="alterar_funcionario">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-primario">Alterar</button>
+            </div>
+        </form>
+    </div>
+
+
+    <!-- REMOVER FUNCIONÁRIO -->
+    <div id="rem-funcionario" class="formulario-secao">
+        <h2>Remover Funcionário</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="remover-matricula">Número de matrícula</label>
+                <input type="text" id="remover-matricula" placeholder="Digite a matrícula para remover" name="matricula_remocao" required>
+            </div>
+
+            <input type="hidden" name="acao" value="remover_funcionario">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-perigo">Remover</button>
+            </div>
+        </form>
+    </div>
+
+
+    <footer>
+        <p>Trabalho de Programação de Sistemas Web 2026</p>
+    </footer>
+</body>
+</html>

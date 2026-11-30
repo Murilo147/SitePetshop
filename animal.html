@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="menu-principal"></header>
+
+    <!-- CADASTRAR ANIMAL -->
+    <div id="cad-animal" class="formulario-secao ativo">
+        <h2>Cadastrar Animal</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="animal-nome">Nome</label>
+                <input type="text" id="animal-nome" placeholder="Digite o nome do animal" name="nome_cadastro" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="animal-especie">Espécie</label>
+                <input type="text" id="animal-especie" placeholder="Digite a espécie" name="especie_cadastro" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="animal-peso">Peso (kg)</label>
+                <input type="number" id="animal-peso" placeholder="Digite o peso" min="0.01" step="0.01" name="peso_cadastro" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="animal-altura">Altura (cm)</label>
+                <input type="number" id="animal-altura" placeholder="Digite a altura" min="0.01" step="0.01" name="altura_cadastro" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="sexo">Sexo</label>
+                <select id="sexo" name="sexo_cadastro" required>
+                    <option value="">Selecione</option>
+                    <option value="Macho">Macho</option>
+                    <option value="Fêmea">Fêmea</option>
+                </select>
+            </div>
+
+            <input type="hidden" name="acao" value="cadastrar_animal">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-primario">Cadastrar</button>
+            </div>
+        </form>
+    </div>
+
+
+    <!-- CONSULTAR ANIMAL -->
+    <div id="cons-animal" class="formulario-secao">
+        <h2>Consultar Animal</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="consulta-ID-animal">ID do animal</label>
+                <input type="text" id="consulta-ID-animal" placeholder="Digite o ID para consulta" name="ID_consulta" required>
+            </div>
+
+            <input type="hidden" name="acao" value="consultar_animal">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-primario">Consultar</button>
+            </div>
+        </form>
+    </div>
+
+
+    <!-- ALTERAR ANIMAL -->
+    <div id="alt-animal" class="formulario-secao">
+        <h2>Alterar Animal</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="alterar-ID-animal">ID do animal</label>
+                <input type="text" id="alterar-ID-animal" placeholder="Digite o ID para pesquisar" name="ID_pesquisa_alteracao" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="alterar-nome-animal">Nome do animal</label>
+                <input type="text" id="alterar-nome-animal" placeholder="Digite o novo nome" name="nome_alteracao">
+            </div>
+
+            <div class="campo-formulario">
+                <label for="alterar-peso">Peso (kg)</label>
+                <input type="number" id="alterar-peso" placeholder="Digite o novo peso" min="0.01" step="0.01" name="peso_alteracao">
+            </div>
+
+            <div class="campo-formulario">
+                <label for="alterar-altura">Altura (cm)</label>
+                <input type="number" id="alterar-altura" placeholder="Digite a nova altura" min="0.01" step="0.01" name="altura_alteracao">
+            </div>
+
+            <input type="hidden" name="acao" value="alterar_animal">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-primario">Alterar</button>
+            </div>
+        </form>
+    </div>
+
+
+    <!-- REMOVER ANIMAL -->
+    <div id="rem-animal" class="formulario-secao">
+        <h2>Remover Animal</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="remover-ID-animal">ID do animal</label>
+                <input type="text" id="remover-ID-animal" placeholder="Digite o ID para remover" name="ID_pesquisa_remocao" required>
+            </div>
+
+            <input type="hidden" name="acao" value="remover_animal">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-perigo">Remover</button>
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <p>Trabalho de Programação de Sistemas Web 2026</p>
+    </footer>
+</body>
+</html>

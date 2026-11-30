@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atendimento</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="menu-principal"></header>
+
+    <!-- CADASTRAR ATENDIMENTO -->
+    <div id="cad-atendimento" class="formulario-secao ativo">
+        <h2>Cadastrar Atendimento</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="cad-codigo">Código</label>
+                <input type="text" id="cad-codigo" placeholder="Digite o código do atendimento" name="codigo_cadastro" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="cad-data-atendimento">Data</label>
+                <input type="date" id="cad-data-atendimento" name="data_atendimento" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="cad-cliente">Cliente</label>
+                <select id="cad-cliente" name="cliente_cadastro" required>
+                    <option value="">Selecione o cliente</option>
+                </select>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="cad-animal">Animal</label>
+                <select id="cad-animal" name="animal_cadastro" required>
+                    <option value="">Selecione o animal</option>
+                </select>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="cad-funcionario">Funcionário</label>
+                <select id="cad-funcionario" name="funcionario_cadastro" required>
+                    <option value="">Selecione o funcionário</option>
+                </select>
+            </div>
+
+            <input type="hidden" name="acao" value="cadastrar_atendimento">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-primario">Cadastrar</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- CONSULTAR ATENDIMENTO -->
+    <div id="cons-atendimento" class="formulario-secao">
+        <h2>Consultar Atendimento</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="cons-codigo">Código do atendimento</label>
+                <input type="text" id="cons-codigo" placeholder="Digite o código para consulta" name="codigo_consulta" required>
+            </div>
+
+            <input type="hidden" name="acao" value="consultar_atendimento">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-primario">Consultar</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- ALTERAR ATENDIMENTO -->
+    <div id="alt-atendimento" class="formulario-secao">
+        <h2>Alterar Atendimento</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="alt-codigo">Código do atendimento</label>
+                <input type="text" id="alt-codigo" placeholder="Digite o código para pesquisar" name="codigo_pesquisa_alteracao" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="alt-data-atendimento">Nova Data</label>
+                <input type="date" id="alt-data-atendimento" name="data_atendimento_alteracao">
+            </div>
+
+            <div class="campo-formulario">
+                <label for="alt-cliente">Cliente</label>
+                <select id="alt-cliente" name="cliente_alteracao">
+                    <option value="">Selecione o novo cliente</option>
+                </select>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="alt-animal">Animal</label>
+                <select id="alt-animal" name="animal_alteracao">
+                    <option value="">Selecione o novo animal</option>
+                </select>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="alt-funcionario">Funcionário</label>
+                <select id="alt-funcionario" name="funcionario_alteracao">
+                    <option value="">Selecione o novo funcionário</option>
+                </select>
+            </div>
+
+            <input type="hidden" name="acao" value="alterar_atendimento">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-primario">Alterar</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- REMOVER ATENDIMENTO -->
+    <div id="rem-atendimento" class="formulario-secao">
+        <h2>Remover Atendimento</h2>
+        <hr>
+
+        <form action="armazena.php" method="POST">
+            <div class="campo-formulario">
+                <label for="rem-codigo">Código do atendimento</label>
+                <input type="text" id="rem-codigo" placeholder="Digite o código para remover" name="codigo_remocao" required>
+            </div>
+
+            <input type="hidden" name="acao" value="remover_atendimento">
+
+            <div class="acoes-formulario">
+                <button type="submit" class="btn-perigo">Remover</button>
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <p>Trabalho de Programação de Sistemas Web 2026</p>
+    </footer>
+</body>
+</html>
